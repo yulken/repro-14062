@@ -1,0 +1,8 @@
+image:
+  repository: traefik
+  tag: v3.8.1
+providers:
+  kubernetesIngressNGINX:
+    enabled: true
+  kubernetesIngress:
+    ingressClass: traefik

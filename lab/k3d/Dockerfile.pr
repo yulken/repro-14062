@@ -1,0 +1,2 @@
+FROM docker.io/traefik:v3.8.1
+COPY traefik-pr14526 /usr/local/bin/traefik
